@@ -92,7 +92,6 @@ To remove a panel, uninstall it in Windows Settings like any other program.
 ## Credits
 
 Built with FFmpeg, yt-dlp, whisper.cpp, Silero VAD, Real-ESRGAN, RIFE, rembg, OpenCV and Electron. Each one keeps its own license.
-Some motion curves, transitions and overlays come from the Malice Smooth Editing Pack, used with the author's permission.
 
 Not affiliated with Adobe or any of the sites above.
 
