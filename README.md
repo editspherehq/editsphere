@@ -26,6 +26,14 @@ You can install one or both. In After Effects, Cut Silences works on the selecte
 
 Bring in sounds, pictures, GIFs and videos, and get the boring cuts done, without opening ten browser tabs.
 
+<p align="center">
+  <img src="images/composer-cut-silences.png" width="820" alt="Cut Silences in EditSphere Composer: a 2:06 video becomes 1:58, with the pauses marked on the waveform">
+</p>
+<p align="center">
+  <img src="images/composer-my-files.png" width="405" alt="My Files in EditSphere Composer: pictures, videos and sounds from your own folders">
+  <img src="images/composer-fake-chat.png" width="405" alt="Fake Chat in EditSphere Composer: an animated Twitch chat">
+</p>
+
 **Add to your timeline**
 
 | Tool | What it does |
@@ -41,7 +49,7 @@ Bring in sounds, pictures, GIFs and videos, and get the boring cuts done, withou
 
 | Tool | What it does |
 |---|---|
-| **Cut Silences** | Finds the pauses, shows you what will go, then cuts. It can also keep only the voices you choose, and remove "um" and "uh" (English only). |
+| **Cut Silences** | Finds the pauses, shows you what will go, then cuts. It can also keep only the voices you choose, and remove "um", "uh" and an extra "like" (English only). |
 | **Remove Background** | Cuts out the picture you selected, right on the timeline. |
 | **Upscale** | Makes a small picture 2x or 4x bigger. |
 | **Slow Motion** | Smooth 2x or 4x slow motion with a speed ramp. It creates the in-between frames, so it doesn't stutter. |
@@ -49,6 +57,14 @@ Bring in sounds, pictures, GIFs and videos, and get the boring cuts done, withou
 ## EditSphere Motion
 
 Titles, movement and effects you click to add. You can go back and change most of them later.
+
+<p align="center">
+  <img src="images/motion-titles.png" width="820" alt="Titles in EditSphere Motion: a preview and a grid of title styles">
+</p>
+<p align="center">
+  <img src="images/motion-animations.png" width="405" alt="Animations in EditSphere Motion, on the Impact page">
+  <img src="images/motion-backgrounds.png" width="405" alt="Backgrounds in EditSphere Motion: an animated pool water background">
+</p>
 
 | Tool | What it does |
 |---|---|
